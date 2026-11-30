@@ -57,6 +57,7 @@ Just start by inviting your friends
 | [ChatBap](https://chatbap.com/) | 🔒 Closed  | ☁ Centralized | 🔐 TLS | Early development | 
 | [Pulse](https://plse.chat/) | 🟢 Open  | 🌐 Federated | 🔐 TLS + E2EE | Early development | 
 | [Blite](https://blite.chat/) | 🟢 Open  | 🏠 Self-hostable  | 🔐 TLS + E2EE | Early development | 
+| [Commy](https://commy.chat/) | 🟢 Open | 🏠 Self-hostable | 🔐 TLS + E2EE | Text, voice and streams; calls go peer to peer; desktop, web, iOS and Android apps |
   
   
 ##  ⚠ Popular, but Not Recommended for casual discord users
